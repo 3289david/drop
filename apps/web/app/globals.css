@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+/*
+  Drop's design language blends three references:
+  - warm cream canvas + pill shapes + circular device "portraits" with orbit
+    connector lines (used literally for the Nearby device constellation)
+  - a single indigo CTA color reserved for the one filled action per screen,
+    with a soft gradient-mesh wash behind the hero
+  - monospace numerics for anything technical (transfer speed, file size,
+    the install command) as the brand's quiet "this is real infrastructure"
+    signal, plus [+] / [x] bracket markers as bullets
+*/
+
+:root {
+  --color-canvas: #faf7f2;
+  --color-canvas-soft: #f3efe8;
+  --color-canvas-card: #ffffff;
+
+  --color-ink: #16181d;
+  --color-ink-secondary: #3a3d45;
+  --color-ink-mute: #6b6e76;
+  --color-ink-faint: #9a9ca3;
+
+  --color-hairline: #e4dfd4;
+  --color-hairline-strong: #d3ccbc;
+
+  --color-primary: #4f3df5;
+  --color-primary-deep: #3f2fd6;
+  --color-primary-press: #2f22a8;
+  --color-primary-soft: #ebe8fd;
+
+  --color-ruby: #e0225f;
+  --color-lemon: #e2a53a;
+  --color-lavender: #b3a6f7;
+
+  --color-surface-dark: #15161b;
+  --color-surface-dark-elevated: #212229;
+  --color-on-dark: #f4f2ec;
+  --color-ash: #8b8d95;
+
+  --color-success: #1f9d55;
+  --color-danger: #d6373f;
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+@theme inline {
+  --color-canvas: var(--color-canvas);
+  --color-canvas-soft: var(--color-canvas-soft);
+  --color-canvas-card: var(--color-canvas-card);
+
+  --color-ink: var(--color-ink);
+  --color-ink-secondary: var(--color-ink-secondary);
+  --color-ink-mute: var(--color-ink-mute);
+  --color-ink-faint: var(--color-ink-faint);
+
+  --color-hairline: var(--color-hairline);
+  --color-hairline-strong: var(--color-hairline-strong);
+
+  --color-primary: var(--color-primary);
+  --color-primary-deep: var(--color-primary-deep);
+  --color-primary-press: var(--color-primary-press);
+  --color-primary-soft: var(--color-primary-soft);
+
+  --color-ruby: var(--color-ruby);
+  --color-lemon: var(--color-lemon);
+  --color-lavender: var(--color-lavender);
+
+  --color-surface-dark: var(--color-surface-dark);
+  --color-surface-dark-elevated: var(--color-surface-dark-elevated);
+  --color-on-dark: var(--color-on-dark);
+  --color-ash: var(--color-ash);
+
+  --color-success: var(--color-success);
+  --color-danger: var(--color-danger);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  font-feature-settings: "ss01";
+}
+
+.font-tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* Gradient mesh: soft atmospheric wash, not a flat CSS gradient. Kept quiet
+   so it reads as calm/instant rather than loud SaaS marketing. */
+.gradient-mesh {
+  background-image:
+    radial-gradient(ellipse 60% 50% at 15% 20%, rgba(226, 165, 58, 0.16), transparent 60%),
+    radial-gradient(ellipse 55% 45% at 85% 10%, rgba(179, 166, 247, 0.22), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 60% 35%, rgba(79, 61, 245, 0.10), transparent 65%),
+    radial-gradient(ellipse 45% 40% at 30% 50%, rgba(224, 34, 95, 0.08), transparent 65%);
+}
+
+/* Thin hand-drawn-feeling orbit arcs connecting device circles. */
+.orbit-line {
+  stroke: var(--color-lemon);
+  stroke-width: 1.25;
+  fill: none;
+  opacity: 0.55;
+}

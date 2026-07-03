@@ -1,0 +1,36 @@
+# Node
+node_modules/
+.pnp
+.pnp.js
+npm-debug.log*
+
+# Next.js
+.next/
+out/
+apps/web/.next/
+
+# Rust
+target/
+apps/helper/target/
+apps/signaling-rs/target/
+
+# Env
+.env
+.env.local
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/
+
+# Build artifacts
+dist/
+build/
+*.log
