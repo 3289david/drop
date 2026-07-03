@@ -14,9 +14,9 @@ const COLUMNS: { title: string; links: { label: string; href: string }[] }[] = [
   {
     title: "Project",
     links: [
-      { label: "Source on GitHub", href: "https://github.com/danwoo1234/drop" },
-      { label: "Signaling server", href: "https://github.com/danwoo1234/drop/tree/main/apps/signaling" },
-      { label: "Report an issue", href: "https://github.com/danwoo1234/drop/issues" },
+      { label: "Source on GitHub", href: "https://github.com/3289david/drop" },
+      { label: "Signaling server", href: "https://github.com/3289david/drop/tree/main/apps/signaling" },
+      { label: "Report an issue", href: "https://github.com/3289david/drop/issues" },
     ],
   },
 ];

@@ -14,7 +14,7 @@ export function Nav() {
           <Link href="/#how-it-works" className="hover:text-ink">How it works</Link>
           <Link href="/#security" className="hover:text-ink">Security</Link>
           <Link href="/install" className="hover:text-ink">Helper</Link>
-          <a href="https://github.com/danwoo1234/drop" className="hover:text-ink">GitHub</a>
+          <a href="https://github.com/3289david/drop" className="hover:text-ink">GitHub</a>
         </nav>
         <LinkButton href="/app" className="!px-5 !py-2 text-[14px]">
           Open Drop

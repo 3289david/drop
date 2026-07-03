@@ -56,7 +56,7 @@ The repo ships a `docker-compose.yml` that runs `web`, `signaling`, and an
 
 ```bash
 # on the VPS, with drop.krl.kr's DNS A record already pointing at it
-git clone https://github.com/danwoo1234/drop.git
+git clone https://github.com/3289david/drop.git
 cd drop
 
 # 1. bootstrap: bring nginx up HTTP-only so certbot can complete its

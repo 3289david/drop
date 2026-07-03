@@ -69,7 +69,7 @@ export default function InstallPage() {
                 build the Helper from source
               </div>
               <pre className="mt-3 whitespace-pre-wrap">
-{`git clone https://github.com/danwoo1234/drop.git
+{`git clone https://github.com/3289david/drop.git
 cd drop/apps/helper
 cargo run --release`}
               </pre>
@@ -78,7 +78,7 @@ cargo run --release`}
               No prebuilt binaries are published yet. Track progress and open
               issues on{" "}
               <a
-                href="https://github.com/danwoo1234/drop"
+                href="https://github.com/3289david/drop"
                 className="text-primary underline underline-offset-2"
               >
                 GitHub
